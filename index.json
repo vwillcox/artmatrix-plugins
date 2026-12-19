@@ -10,10 +10,12 @@
     "blackhole": "Blackhole",
     "block_drop": "Block Drop",
     "cells": "Cells",
+    "christmas_countdown": "Christmas Countdown",
     "co2_matrix": "CO2 Matrix",
     "contours": "Contours",
     "domain_warp": "Domain Warp",
     "earthquake_map": "Earthquake Map",
+    "fibre_optics": "Fibre Optics",
     "firework": "Firework",
     "flipdots": "Flip Dots",
     "flow": "Flow",
@@ -25,10 +27,12 @@
     "kritter": "Kritter",
     "magic_portal": "Magic Portal",
     "maze": "Maze",
+    "moire": "Moir\u00e9",
     "moonlight": "Moonlight",
     "neon_corridor": "Neon Corridor",
     "now_playing": "Now Playing",
     "ocean": "Ocean",
+    "plasma_ball": "Plasma Ball",
     "random_bots": "Random Bots",
     "random_shapes": "Random Shapes",
     "random_triangles": "Random Triangles",
@@ -108,6 +112,12 @@
       "category": "Visualisations",
       "hash": "ef56814d7be7"
     },
+    "christmas_countdown": {
+      "description": "Candy cane themed Christmas countdown with settling snow",
+      "author": "Pimoroni",
+      "category": "Information",
+      "hash": "76d5b4167dcd"
+    },
     "co2_matrix": {
       "description": "The CO2 level from an SCD41 breakout",
       "author": "Pimoroni",
@@ -131,6 +141,12 @@
       "author": "Pimoroni",
       "category": "Information",
       "hash": "142d67c343cf"
+    },
+    "fibre_optics": {
+      "description": "A burst of glowing fibre-optic tips in drifting colours",
+      "author": "Pimoroni",
+      "category": "Scenes",
+      "hash": "f794f157a18d"
     },
     "firework": {
       "description": "Fireworks bursting in the night sky",
@@ -198,6 +214,12 @@
       "category": "Scenes",
       "hash": "b6d772814423"
     },
+    "moire": {
+      "description": "Turning stripes and rings that make moir\u00e9 bands",
+      "author": "Pimoroni",
+      "category": "Visualisations",
+      "hash": "6d772b451902"
+    },
     "moonlight": {
       "description": "A moonlit coast, drifting clouds and a glittering sea",
       "author": "Pimoroni",
@@ -221,6 +243,12 @@
       "author": "Pimoroni",
       "category": "Visualisations",
       "hash": "5133109f24ea"
+    },
+    "plasma_ball": {
+      "description": "A plasma ball desk toy",
+      "author": "Pimoroni",
+      "category": "Scenes",
+      "hash": "5e0b8a213b8d"
     },
     "random_bots": {
       "description": "Random robot portraits from DiceBear",

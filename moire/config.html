@@ -1,0 +1,9 @@
+<form method="post" action="/config?plugin={{ plugin }}" data-autosave>
+  <fieldset>
+    <legend>Pattern</legend>
+    <div class="presets">
+      <label><input type="radio" name="pattern" value="rings" {{ "checked" if placeholder.pattern == "rings" else "" }}>Rings</label>
+      <label><input type="radio" name="pattern" value="stripes" {{ "checked" if placeholder.pattern == "stripes" else "" }}>Stripes</label>
+    </div>
+  </fieldset>
+</form>

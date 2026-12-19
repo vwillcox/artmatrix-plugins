@@ -1,0 +1,23 @@
+{
+  "name": "Fibre Optics",
+  "version": "1.0.0",
+  "hash": "f794f157a18d",
+  "description": "A burst of glowing fibre-optic tips in drifting colours",
+  "author": "Pimoroni",
+  "category": "Scenes",
+  "requires_internet": false,
+  "urls": [
+    [
+      "plugins/fibre_optics/__init__.py",
+      "__init__.py"
+    ],
+    [
+      "plugins/fibre_optics/config.html",
+      "config.html"
+    ],
+    [
+      "plugins/fibre_optics/thumbnail.png",
+      "thumbnail.png"
+    ]
+  ]
+}

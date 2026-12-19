@@ -1,0 +1,20 @@
+<form method="post" action="/config?plugin={{ plugin }}" data-autosave>
+  <style>
+    /* the wheel and rainbow pick their own colours.
+       greyed rather than disabled, disabled inputs don't get posted */
+    form:has(input[name="colours"]:checked:not([value="single"])) .colour-field { opacity: 0.4; pointer-events: none; }
+  </style>
+  <fieldset>
+    <legend>Colours</legend>
+    <div class="presets">
+      <label><input type="radio" name="colours" value="single" {{ "checked" if placeholder.colours == "single" else "" }}>Single colour</label>
+      <label><input type="radio" name="colours" value="wheel" {{ "checked" if placeholder.colours == "wheel" else "" }}>Colour wheel</label>
+      <label><input type="radio" name="colours" value="sweep" {{ "checked" if placeholder.colours == "sweep" else "" }}>Rainbow</label>
+    </div>
+  </fieldset>
+
+  <fieldset class="colour-field">
+    <legend>Colour</legend>
+    <input type="color" name="colour" aria-label="Colour" value="{{ '#%02x%02x%02x' % placeholder.colour }}">
+  </fieldset>
+</form>
