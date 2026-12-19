@@ -1,0 +1,23 @@
+{
+  "name": "Moir\u00e9",
+  "version": "1.0.0",
+  "hash": "6d772b451902",
+  "description": "Turning stripes and rings that make moir\u00e9 bands",
+  "author": "Pimoroni",
+  "category": "Visualisations",
+  "requires_internet": false,
+  "urls": [
+    [
+      "plugins/moire/__init__.py",
+      "__init__.py"
+    ],
+    [
+      "plugins/moire/config.html",
+      "config.html"
+    ],
+    [
+      "plugins/moire/thumbnail.png",
+      "thumbnail.png"
+    ]
+  ]
+}

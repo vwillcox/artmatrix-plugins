@@ -1,0 +1,11 @@
+<form method="post" action="/config?plugin={{ plugin }}" data-autosave>
+  <fieldset>
+    <legend>Colour scheme</legend>
+    <div class="presets">
+      <label><input type="radio" name="scheme" value="classic" {{ "checked" if placeholder.scheme == "classic" else "" }}>Classic</label>
+      <label><input type="radio" name="scheme" value="ice" {{ "checked" if placeholder.scheme == "ice" else "" }}>Ice</label>
+      <label><input type="radio" name="scheme" value="toxic" {{ "checked" if placeholder.scheme == "toxic" else "" }}>Toxic</label>
+      <label><input type="radio" name="scheme" value="ember" {{ "checked" if placeholder.scheme == "ember" else "" }}>Ember</label>
+    </div>
+  </fieldset>
+</form>

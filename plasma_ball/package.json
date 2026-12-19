@@ -1,0 +1,23 @@
+{
+  "name": "Plasma Ball",
+  "version": "1.0.0",
+  "hash": "5e0b8a213b8d",
+  "description": "A plasma ball desk toy",
+  "author": "Pimoroni",
+  "category": "Scenes",
+  "requires_internet": false,
+  "urls": [
+    [
+      "plugins/plasma_ball/__init__.py",
+      "__init__.py"
+    ],
+    [
+      "plugins/plasma_ball/config.html",
+      "config.html"
+    ],
+    [
+      "plugins/plasma_ball/thumbnail.png",
+      "thumbnail.png"
+    ]
+  ]
+}
